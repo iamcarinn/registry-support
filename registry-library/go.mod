@@ -4,7 +4,7 @@ go 1.18
 
 require (
 	github.com/containerd/containerd v1.6.12
-	github.com/devfile/registry-support/index/generator v0.0.0
+	github.com/devfile/registry-support/index/generator v0.0.0-20220624203950-e7282a4695b6
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/hashicorp/go-version v1.4.0
 	github.com/mitchellh/go-homedir v1.1.0
@@ -74,5 +74,3 @@ require (
 	sigs.k8s.io/json v0.0.0-20220713155537-f223a00ba0e2 // indirect
 	sigs.k8s.io/structured-merge-diff/v4 v4.2.3 // indirect
 )
-
-replace github.com/devfile/registry-support/index/generator v0.0.0 => ../index/generator
